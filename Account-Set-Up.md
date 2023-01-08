@@ -1,5 +1,5 @@
 # Objective
-One sentence describe main focus of the journal <br>
+Open a new Wiki page and learn basic editing with Markdown and Mediawiki modes. <br>
 Time Estimated: ~ 1 h <br>
 Time Taken: ~ 1.5 h <br>
 Started Date: 2023-01-08 <br>
