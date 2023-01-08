@@ -1,0 +1,27 @@
+__TOC__
+
+= Purpose =
+The purpose of this journal is...
+
+= Duration =
+Time Estimated: xxx h <br>
+Time Taken: xxx h <br>
+Started Date: <br>
+Finished Date: <br>
+
+= Procedure =
+* 
+
+= Result =
+*
+
+= Conclusion =
+*
+
+= Next Steps =
+*
+
+= Questions (If any) =
+
+
+= Reference =
