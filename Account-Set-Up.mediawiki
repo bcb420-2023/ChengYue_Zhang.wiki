@@ -1,0 +1,46 @@
+__TOC__
+= Purpose =
+Open a new Wiki page and learn basic editing with Markdown and Mediawiki modes. <br>
+
+= Duration =
+Time Estimated: ~ 1 h <br>
+Time Taken: ~ 1.5 h <br>
+Started Date: 2023-01-08 <br>
+Finished Date: 2023-01-08
+
+
+= Procedure =
+== Added issue to the class repository and Accepted invitation ==
+
+== Created Home page for my Wiki ==
+* Structure of my Wiki: <br>
+# Brief self-intro <br>
+# Course Content journal -> To write down notes when reading books or having lectures <br>
+# Assignments journal -> To submit assignments <br>
+# Paper journals -> To write down notes when reading paper <br>
+
+== Generated journal template ==
+* Generated the template for journal entry <br>
+* Pro: Eases future use
+
+= Result =
+* Created my own Wiki page
+* Learned how to edit with MediaWiki mode and Markdown mode.
+
+= Conclusion =
+* MediaWiki mode can do the trick of Table of Contents
+
+= Next Steps =
+* Install Docker
+* Learn about image and container
+
+= Conclusion =
+* Learned basic syntax for editing wiki page
+* Learned to organize the notes in the most efficient way for me
+
+
+= Questions (If any) =
+
+= Cross-References =
+* Steipe, B., & Isserlin, R. (2022). Unit 1 Bioinfo Prep https://bcb420-2022.github.io/General_course_prep/
+* ExampleStudent Wiki. https://github.com/bcb420-2023/ExampleStudent/wiki
