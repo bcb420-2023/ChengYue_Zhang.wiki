@@ -18,11 +18,16 @@ Finished Date: YYYY/MM/DD
 
 ***
 # Conclusion
-
+* key point 1
+* Key point 2
 
 ***
 # Questions (If any)
+**Q**: Question 1 <br>
+**A**: If got the answer to this question, write it here.
 
+**Q**: Question 2 <br>
+**A**: Answer for Question 2.
 
 ***
 
