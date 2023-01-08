@@ -14,7 +14,7 @@ Finished Date: 2023-01-
 * Follow installation instructions
 * Type `docker run hello-world` to make sure it is successfully downloaded.
 
-Make sure to check your operating system. I downloaded the version which requires Intel CPU on my Mac, and it failed. 
+Make sure to check your chip. I downloaded the version which requires Intel CPU on my Mac, and it failed. 
 
 == Create Container for the course ==
 
@@ -33,7 +33,7 @@ Make sure to check your operating system. I downloaded the version which require
 
 
 = Conclusion =
-* Check your OS before download software
+* Check your chip and OS before download software
 * Docker container makes it convenient for users to run your code with required environment
 
 = Next Steps =
