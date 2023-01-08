@@ -11,7 +11,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 # Jounals
 ## Course Contents
 * [Journal Template](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Journal-Template)
-* Docker
+* [Docker](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Docker)
 * R Basics (Book)
 * Bioinfo Basics (Book)
 * [Lecture Notes](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Lecture-Notes)
