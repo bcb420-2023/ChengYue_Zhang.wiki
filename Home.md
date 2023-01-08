@@ -1,0 +1,30 @@
+Welcome to the ChengYue Zhang's wiki for BCB420 2023!
+
+***
+# ChengYue Zhang
+4th year Bioinformatics & Computational Biology Specialist <br>
+Email: shengyue.zhang@mail.utoronto.ca
+
+***
+
+
+# Jounals
+## Course Contents
+* Journal Template
+* Docker
+* R Basics (Book)
+* Bioinfo Basics (Book)
+* Lecture Notes
+
+## Assignments
+* A1
+* A2
+* A3
+
+## Papers
+* Template for paper journals
+
+***
+
+# Insights!
+* 
