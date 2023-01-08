@@ -25,6 +25,3 @@ Email: shengyue.zhang@mail.utoronto.ca
 * [Paper Notes Template](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Paper-Notes-Template)
 
 ***
-
-# Insights!
-* 
