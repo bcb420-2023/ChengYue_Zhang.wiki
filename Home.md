@@ -14,7 +14,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 * Docker
 * R Basics (Book)
 * Bioinfo Basics (Book)
-* Lecture Notes
+* [Lecture Notes](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Lecture-Notes)
 
 ## Assignments
 * A1
