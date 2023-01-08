@@ -22,7 +22,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 * A3
 
 ## Papers
-* Template for paper journals
+* [Paper Notes Template](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Template-for-paper-journals)
 
 ***
 
