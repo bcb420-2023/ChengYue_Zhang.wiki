@@ -5,9 +5,9 @@ Install Docker and create container for the course. <br>
 
 = Duration =
 Time Estimated: ~ 1 h <br>
-Time Taken: xxx h <br>
+Time Taken: ~ 1 h <br>
 Started Date: 2023-01-08 <br>
-Finished Date: 2023-01-
+Finished Date: 2023-01-08
 
 = Progress =
 == Install Docker ==
