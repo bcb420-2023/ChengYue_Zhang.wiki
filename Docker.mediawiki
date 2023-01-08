@@ -1,4 +1,5 @@
 __TOC__
+
 = Purpose =
 Install Docker and create container for the course. <br>
 
@@ -20,21 +21,32 @@ Make sure to check your chip. I downloaded the version which requires Intel CPU 
 
 === Watch Video about Docker ===
 * Link: [https://q.utoronto.ca/courses/294979/files/24035532?module_item_id=4287797]
-*
 
 
 === Read through Slides ===
 * Link: [https://q.utoronto.ca/courses/294979/files/24086816?module_item_id=4315655]
-*
+* Container: A "box" to run pipeline with consistent environment.
+* Image: Blueprint of a container, which contains everything the container needs to run.
+* Dockerfile: A set of commands to create the image
+* Run the following to download the BCB420 image and container
+<pre class="bash">
+docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2023
+</pre>
+* Make sure Docker Desktop is open when running the above
+* The other way I found which is equivalent to the above command, is first run <pre class="bash"> docker pull risserlin/bcb420-base-image </pre> then open Docker Desktop, find this image, and click the triangle which indicates "run".
+
+=== Docker Intro Page ===
+* Link: [https://docker-curriculum.com/]
 
 = Results =
 * Successfully downloaded Docker
-* 
+* Downloaded BCB420 image and container
+* Run BCB420 image and container
 
 
 = Conclusion =
 * Check your chip and OS before download software
-* Docker container makes it convenient for users to run your code with required environment
+* Docker container makes it convenient to run your pipeline with consistent environment
 
 = Next Steps =
 * Read the assigned paper and take notes
@@ -42,5 +54,5 @@ Make sure to check your chip. I downloaded the version which requires Intel CPU 
 = Questions (If any) =
 
 
-= References =
+= Cross-References =
 * Quercus (2023). Modules. [https://q.utoronto.ca/courses/294979/modules]
