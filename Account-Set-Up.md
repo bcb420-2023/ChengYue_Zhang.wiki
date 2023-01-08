@@ -13,9 +13,9 @@ Finished Date: 2023-01-08
 ## II. Created Home page for my Wiki
 * Structure of my Wiki: <br>
 1. Brief self-intro <br>
-2. Journal section -> To write down notes when reading books or having lectures <br>
-3. Assignments section -> To submit assignments <br>
-4. Paper journals section -> To write down notes when reading paper <br>
+2. Course Content journal -> To write down notes when reading books or having lectures <br>
+3. Assignments journal -> To submit assignments <br>
+4. Paper journals -> To write down notes when reading paper <br>
 
 * Generated journal template
 Copy and paste the template for each journal entry <br>
