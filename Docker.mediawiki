@@ -9,14 +9,14 @@ Started Date: 2023-01-08 <br>
 Finished Date: 2023-01-
 
 = Progress =
-== I. Install Docker ==
+== Install Docker ==
 * Install from https://www.docker.com/products/docker-desktop/
 * Follow installation instructions
 * Type `docker run hello-world` to make sure it is successfully downloaded.
 
 Make sure to check your operating system. I downloaded the version which requires Intel CPU on my Mac, and it failed. 
 
-== II. Create Container for the course ==
+== Create Container for the course ==
 
 === Watch Video about Docker ===
 * Link: [https://q.utoronto.ca/courses/294979/files/24035532?module_item_id=4287797]
