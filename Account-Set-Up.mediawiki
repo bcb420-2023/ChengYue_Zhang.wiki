@@ -1,6 +1,9 @@
 __TOC__
 = Purpose =
-Open a new Wiki page and learn basic editing with Markdown and Mediawiki modes. <br>
+* Open a new Wiki page
+* Learn basic editing with Markdown and Mediawiki modes.
+* Download Docker
+* Create new image and container from BCB420 coursefile
 
 = Duration =
 Time Estimated: ~ 1 h <br>
@@ -23,6 +26,9 @@ Finished Date: 2023-01-08
 * Generated the template for journal entry <br>
 * Pro: Eases future use
 
+== Install Docker & Create Image ==
+See [https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Docker/ Docker Journal]
+
 = Result =
 * Created my own Wiki page
 * Learned how to edit with MediaWiki mode and Markdown mode.
@@ -31,8 +37,7 @@ Finished Date: 2023-01-08
 * MediaWiki mode can do the trick of Table of Contents
 
 = Next Steps =
-* Install Docker
-* Learn about image and container
+* play around with Docker
 
 = Conclusion =
 * Learned basic syntax for editing wiki page
