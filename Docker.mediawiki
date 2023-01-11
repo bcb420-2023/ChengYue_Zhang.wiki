@@ -55,6 +55,5 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 ** Solution 1: Add "--platform linux/amd64" in the command line. (Not working)
 ** Solution 2: Deleted the bcb430 image from my local computer, and rerun the command. (Not working)
 
-
 = Cross-References =
 * Quercus (2023). Modules. [https://q.utoronto.ca/courses/294979/modules]
