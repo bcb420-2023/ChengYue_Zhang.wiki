@@ -46,12 +46,14 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 
 = Conclusion =
 * Check your chip and OS before download software
-* Docker container makes it convenient to run your pipeline with consistent environment
 
 = Next Steps =
 * Read the assigned paper and take notes
 
 = Questions (If any) =
+* When trying to connect to localhost:8787, I encountered the error "Could not connect to the R session on RStudio Server". I searched online and found that this might be a Mac specific problem (I am using MacOS M1 chip). 
+** Solution 1: Add "--platform linux/amd64" in the command line. (Not working)
+** Solution 2: Deleted the bcb430 image from my local computer, and rerun the command. (Not working)
 
 
 = Cross-References =
