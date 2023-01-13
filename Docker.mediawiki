@@ -59,7 +59,28 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 * When trying to connect to localhost:8787, I encountered the error "Could not connect to the R session on RStudio Server". I searched online and found that this might be a Mac specific problem (I am using MacOS M1 chip). 
 ** Solution 1: Add "--platform linux/amd64" in the command line. (Not working)
 ** Solution 2: Deleted the bcb430 image from my local computer, and rerun the command. (Not working)
-** Solution 3: Create R notebooks in RStudio on my own computer, then compile and knit the file in docker through command line. (Testing...)
+** Solution 3: Create R notebooks in RStudio on my own computer, then compile and knit the file in docker through command line. The following is the detailed steps:
+
+# Some information you need to know:<br>
+
+Let's imagine two separate boxes, (i) your own computer, and (ii)docker. These two boxes share different spaces, but we would want to achieve the goal that whatever change you did in one box would also update the change to the other box. For example, from [https://bcb420-2023.github.io/R_basics/r-install.html#r_docker Chapter 2] of the book, our task is to create a R notebook on Docker R server, which is saved in directory "home/rstudio/projects" in Docker, but at the same time, the notebook should also be found on our own computer.
+# Create a directory on your own computer where you would like to save all R scripts throughout the course.
+# Mount to the "/home/rstudio/projects" directory on Docker by using the following command line structure:
+<pre class="bash">
+docker run docker run --rm -v <path to your local directory>:/home/rstudio/projects risserlin/bcb420-base-image:winter2023 <command>
+</pre>
+# Open RStudio on your computer, set the working directory to the folder which you generated above.
+# Create an R notebook and save it. I named it test.Rmd
+# Try the following command:
+
+<pre class="bash">
+docker run docker run --rm -v <path to your local directory>:/home/rstudio/projects risserlin/bcb420-base-image:winter2023 ls home/rstudio/projects
+</pre>
+
+You should see the test.Rmd file showing up in the list. <br>
+
+However, I encountered a new problem. When I tried to compile the test.Rmd file in docker using the above command line structure, an error showed up saying "Error in -title : invalid argument to unary operator". I have no idea what that means, so I better figure that out.
+
 
 = Cross-References =
 * Quercus (2023). Modules. [https://q.utoronto.ca/courses/294979/modules]
