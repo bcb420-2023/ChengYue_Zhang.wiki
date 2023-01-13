@@ -47,6 +47,8 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 * Successfully downloaded Docker
 * Downloaded BCB420 image and container
 * Run BCB420 image and container
+* Successfully created RNotebook and a testing script
+* The testing script can be successfully run on docker through command line
 
 
 = Conclusion =
@@ -72,12 +74,16 @@ docker run --rm -v /Users/antioxidant233/St.George/2023Winter/BCB420/projects:/h
 
 Let's imagine two separate boxes, (i) your own computer, and (ii)docker. These two boxes share different spaces, but we would want to achieve the goal that whatever change you did in one box would also update the change to the other box. For example, from [https://bcb420-2023.github.io/R_basics/r-install.html#r_docker Chapter 2] of the book, our task is to create a R notebook on Docker R server, which is saved in directory "home/rstudio/projects" in Docker, but at the same time, the notebook should also be found on our own computer.
 1. Create a directory on your own computer where you would like to save all R scripts throughout the course. <br>
+
 2. Mount to the "/home/rstudio/projects" directory on Docker by using the following command line structure:
 <pre class="bash">
 docker run docker run --rm -v <path to your local directory>:/home/rstudio/projects risserlin/bcb420-base-image:winter2023 <command>
 </pre>
+
 3. Open RStudio on your computer, set the working directory to the folder which you generated above.<br>
+
 4. Create an R notebook and save it. I named it test.Rmd <br>
+
 5. Try the following command:
 
 <pre class="bash">
