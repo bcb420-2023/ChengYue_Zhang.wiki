@@ -18,6 +18,7 @@ Finished Date: 2023-01-08
 Make sure to check your chip. I downloaded the version which requires Intel CPU on my Mac, and it failed. 
 
 == Create Container for the course ==
+* Pull bcb420 image from [https://hub.docker.com/r/risserlin/bcb420-base-image here]
 
 === Watch Video about Docker ===
 * Link: [https://q.utoronto.ca/courses/294979/files/24035532?module_item_id=4287797]
@@ -38,6 +39,10 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 === Docker Intro Page ===
 * Link: [https://docker-curriculum.com/]
 
+= Create R Notebook =
+* Followed the steps from [https://bcb420-2023.github.io/R_basics/r-install.html#r_docker here]
+
+
 = Results =
 * Successfully downloaded Docker
 * Downloaded BCB420 image and container
@@ -54,6 +59,8 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 * When trying to connect to localhost:8787, I encountered the error "Could not connect to the R session on RStudio Server". I searched online and found that this might be a Mac specific problem (I am using MacOS M1 chip). 
 ** Solution 1: Add "--platform linux/amd64" in the command line. (Not working)
 ** Solution 2: Deleted the bcb430 image from my local computer, and rerun the command. (Not working)
+** Solution 3: Create R notebooks in RStudio on my own computer, then compile and knit the file in docker through command line. (Testing...)
 
 = Cross-References =
 * Quercus (2023). Modules. [https://q.utoronto.ca/courses/294979/modules]
+* Steipe, B., & Isserlin, R. (2022) Chapter 2 Installing R and RStudio [https://bcb420-2023.github.io/R_basics/r-install.html#r_docker]
