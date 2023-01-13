@@ -92,7 +92,6 @@ docker run docker run --rm -v <path to your local directory>:/home/rstudio/proje
 
 You should see the test.Rmd file showing up in the list. <br>
 
-(The following might be unnecessary...) <br>
 However, I encountered a new problem. When I tried to knit the test.Rmd file in docker to PDF using the Rscript "rmarkdown::render("/home/rstudio/projects/test.Rmd") command line, an error showed up saying "Error in strsplit(version_info, "\n")[[1]] : subscript out of bounds". I have no idea what that means, so I better figure that out.
 * Update: This error showed because I am missing a package called pandoc in Docker R. Thus, I need to first install that package in my image, then I should be able to render my notebook using the following command:
 
