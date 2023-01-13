@@ -51,27 +51,34 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 
 = Conclusion =
 * Check your chip and OS before download software
+* Write R files on my own laptop in the mounted directory, then go to terminal and type the following command to run the script on docker
+<pre>
+docker run --rm -v /Users/antioxidant233/St.George/2023Winter/BCB420/projects:/home/rstudio/projects risserlin/bcb420-base-image:winter2023-arm64 Rscript -e /home/rstudio/projects/whatever.R
+</pre>
 
 = Next Steps =
 * Read the assigned paper and take notes
+* Figure out how to install the pandoc package onto Docker R so that I can knit the .Rmd file to PDF through docker command line.
+** Actually... This step might not be necessary because if I have already mounted the directory, I can just render the notebook on my own laptop...
+
 
 = Questions (If any) =
 * When trying to connect to localhost:8787, I encountered the error "Could not connect to the R session on RStudio Server". I searched online and found that this might be a Mac specific problem (I am using MacOS M1 chip). 
 ** Solution 1: Add "--platform linux/amd64" in the command line. (Not working)
 ** Solution 2: Deleted the bcb430 image from my local computer, and rerun the command. (Not working)
-** Solution 3: Create R notebooks in RStudio on my own computer, then compile and knit the file in docker through command line. The following is the detailed steps:
+** Solution 3: Create R notebooks in RStudio on my own computer, then compile and knit the file in docker through command line. The following are the detailed steps:
 
 # Some information you need to know:<br>
 
 Let's imagine two separate boxes, (i) your own computer, and (ii)docker. These two boxes share different spaces, but we would want to achieve the goal that whatever change you did in one box would also update the change to the other box. For example, from [https://bcb420-2023.github.io/R_basics/r-install.html#r_docker Chapter 2] of the book, our task is to create a R notebook on Docker R server, which is saved in directory "home/rstudio/projects" in Docker, but at the same time, the notebook should also be found on our own computer.
-# Create a directory on your own computer where you would like to save all R scripts throughout the course.
-# Mount to the "/home/rstudio/projects" directory on Docker by using the following command line structure:
+1. Create a directory on your own computer where you would like to save all R scripts throughout the course. <br>
+2. Mount to the "/home/rstudio/projects" directory on Docker by using the following command line structure:
 <pre class="bash">
 docker run docker run --rm -v <path to your local directory>:/home/rstudio/projects risserlin/bcb420-base-image:winter2023 <command>
 </pre>
-# Open RStudio on your computer, set the working directory to the folder which you generated above.
-# Create an R notebook and save it. I named it test.Rmd
-# Try the following command:
+3. Open RStudio on your computer, set the working directory to the folder which you generated above.<br>
+4. Create an R notebook and save it. I named it test.Rmd <br>
+5. Try the following command:
 
 <pre class="bash">
 docker run docker run --rm -v <path to your local directory>:/home/rstudio/projects risserlin/bcb420-base-image:winter2023 ls home/rstudio/projects
@@ -79,8 +86,13 @@ docker run docker run --rm -v <path to your local directory>:/home/rstudio/proje
 
 You should see the test.Rmd file showing up in the list. <br>
 
-However, I encountered a new problem. When I tried to compile the test.Rmd file in docker using the above command line structure, an error showed up saying "Error in -title : invalid argument to unary operator". I have no idea what that means, so I better figure that out.
+(The following might be unnecessary...) <br>
+However, I encountered a new problem. When I tried to knit the test.Rmd file in docker to PDF using the Rscript "rmarkdown::render("/home/rstudio/projects/test.Rmd") command line, an error showed up saying "Error in strsplit(version_info, "\n")[[1]] : subscript out of bounds". I have no idea what that means, so I better figure that out.
+* Update: This error showed because I am missing a package called pandoc in Docker R. Thus, I need to first install that package in my image, then I should be able to render my notebook using the following command:
 
+<pre class="bash">
+docker run --rm -v /Users/antioxidant233/St.George/2023Winter/BCB420/projects:/home/rstudio/projects risserlin/bcb420-base-image:winter2023-arm64 Rscript -e "rmarkdown::render('home/rstudio/projects/test.Rmd')"
+</pre>
 
 = Cross-References =
 * Quercus (2023). Modules. [https://q.utoronto.ca/courses/294979/modules]
