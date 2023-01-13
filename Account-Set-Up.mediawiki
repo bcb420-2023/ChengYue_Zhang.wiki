@@ -37,7 +37,7 @@ See [https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Docker/ Docker Journal]
 * MediaWiki mode can do the trick of Table of Contents
 
 = Next Steps =
-* play around with Docker
+* Figure out how to knit R notebooks on Mac M1 with Docker
 
 = Conclusion =
 * Learned basic syntax for editing wiki page
