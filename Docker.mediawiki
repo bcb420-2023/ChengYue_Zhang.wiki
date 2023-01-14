@@ -41,7 +41,7 @@ docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 
 
 == Create R Notebook ==
 * Followed the steps from [https://bcb420-2023.github.io/R_basics/r-install.html#r_docker here]
-* A question regarding calculating the fold change for each gene: In our matrix, we have two groups, "cond" and "ctrl", and each group has 5 samples. If we are to calculate fold change, should we calculate it as "cond1" vs "ctrl1", "cond2" vs "ctrl2" etc, or should we use the method in DESeq2 package, where they use some term called "pseudo-reference counts" to normalize the samples in each group, then calculate the lo2FC overall?
+* A question regarding calculating the fold change for each gene: In our matrix, we have two groups, "cond" and "ctrl", and each group has 5 samples. If we are to calculate fold change, should we calculate it as "cond1" vs "ctrl1", "cond2" vs "ctrl2" etc, or should we use the method in DESeq2 package, where they use some term called "pseudo-reference counts" to normalize the samples in each group, then calculate the log2FC overall?
 
 
 = Results =
