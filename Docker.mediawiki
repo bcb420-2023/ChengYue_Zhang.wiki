@@ -62,7 +62,7 @@ docker run --rm -v /Users/antioxidant233/St.George/2023Winter/BCB420/projects:/h
 = Next Steps =
 * Read the assigned paper and take notes
 * Figure out how to install the pandoc package onto Docker R so that I can knit the .Rmd file to PDF through docker command line.
-** Actually... This step might not be necessary because if I have already mounted the directory, I can just render the notebook on my own laptop...
+
 
 
 = Questions (If any) =
