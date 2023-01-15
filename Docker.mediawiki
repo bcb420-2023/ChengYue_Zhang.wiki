@@ -19,6 +19,8 @@ Make sure to check your chip. I downloaded the version which requires Intel CPU 
 
 == Create Container for the course ==
 * Pull bcb420 image from [https://hub.docker.com/r/risserlin/bcb420-base-image here]
+* Write a dockerfile with base image of bcb420 course image, and then downloaded DESeq2 and pheatmap packages
+* Build the new image, named as my-bcb420-image
 
 === Watch Video about Docker ===
 * Link: [https://q.utoronto.ca/courses/294979/files/24035532?module_item_id=4287797]
