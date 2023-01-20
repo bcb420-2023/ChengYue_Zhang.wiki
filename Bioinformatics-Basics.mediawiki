@@ -1,0 +1,8 @@
+__TOC__
+== Unit 2. Abstractions for Bioinformatics ==
+* Describe an abstraction to represent protein-protein interactions:
+** A network can represent the physical interaction between proteins. Each node represents a protein, and each edge represents the interaction between two nodes.
+
+
+== References ==
+* Steipe, B.(2017) Unit 1 Bioinfo Prep[https://bcb420-2023.github.io/Bioinfo_Basics/abstractions.html]
