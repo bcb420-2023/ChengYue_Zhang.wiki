@@ -1,7 +1,14 @@
 __TOC__
+== Unit 1. Bioinfo Prep ==
+=== Chapter 5 Plagiarism ===
+* '''Full Disclosure Policy''': Reference all resources you used.
+* How to reference:
+** contextualize your attributions with statements such as: <br> “inspired by…”,<br> “based on…”,<br> “according to …”,<br> “following …”,<br> “see also …”,<br> etc. as appropriate.<br>
+* Do not the same material from previous courses.
+* When assignment contains coding, the exact code you submit must generate the exact output that is claimed for it.
 
-== MGY441 Course Journal ==
-[https://docs.google.com/document/d/1k_nU6ju8w5b0MFGb2nlSn07_eLlAWY00h2CfXjT4PMc/edit#heading=h.6wwbfegsna3p Google Drive URL]
+
+
 == Unit 2. Abstractions for Bioinformatics ==
 * Describe an abstraction to represent protein-protein interactions:
 ** A network can represent the physical interaction between proteins. Each node represents a protein, and each edge represents the interaction between two nodes.
