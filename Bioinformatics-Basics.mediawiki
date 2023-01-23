@@ -1,6 +1,9 @@
 __TOC__
 == Unit 1. Bioinfo Prep ==
 
+=== Chapter 2 Wiki ===
+* <code> Write code inside here </code>
+
 === Chapter 5 Plagiarism ===
 * '''Full Disclosure Policy''': Reference all resources you used.
 * How to reference:
