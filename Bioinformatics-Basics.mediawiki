@@ -1,11 +1,14 @@
 __TOC__
 == Unit 1. Bioinfo Prep ==
+
 === Chapter 5 Plagiarism ===
 * '''Full Disclosure Policy''': Reference all resources you used.
 * How to reference:
 ** contextualize your attributions with statements such as: <br> “inspired by…”,<br> “based on…”,<br> “according to …”,<br> “following …”,<br> “see also …”,<br> etc. as appropriate.<br>
 * Do not the same material from previous courses.
 * When assignment contains coding, the exact code you submit must generate the exact output that is claimed for it.
+
+=== Chapter 6 Data Backup ==
 
 
 
