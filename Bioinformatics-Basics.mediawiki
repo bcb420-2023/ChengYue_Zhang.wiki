@@ -31,9 +31,13 @@ __TOC__
 
 
 
-== Unit 2. Abstractions for Bioinformatics ==
+== Unit 2. Bioinfo ==
+=== Chapter 2 Abstractions for Bioinformatics ===
 * Describe an abstraction to represent protein-protein interactions:
 ** A network can represent the physical interaction between proteins. Each node represents a protein, and each edge represents the interaction between two nodes.
+
+=== Chapter 3 Storing Data ===
+* Use '''Entity-Relationship Diagram (ERD)''' as protein data model, which includes the protein, taxonomy and feature annotations. Entity names are at the top of each box, attributes are listed below.
 
 
 == References ==
