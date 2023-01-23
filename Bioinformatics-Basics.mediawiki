@@ -1,4 +1,7 @@
 __TOC__
+
+== MGY441 Course Journal ==
+[https://docs.google.com/document/d/1k_nU6ju8w5b0MFGb2nlSn07_eLlAWY00h2CfXjT4PMc/edit#heading=h.6wwbfegsna3p Google Drive URL]
 == Unit 2. Abstractions for Bioinformatics ==
 * Describe an abstraction to represent protein-protein interactions:
 ** A network can represent the physical interaction between proteins. Each node represents a protein, and each edge represents the interaction between two nodes.
