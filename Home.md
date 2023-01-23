@@ -13,7 +13,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 * [Account Set Up](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Account-Set-Up)
 * [Docker](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Docker)
 * [Journal Template](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Journal-Template)
-* R Basics (Book)
+* [R Basics (Book)](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/R-Basics)
 * [Bioinfo Basics (Book)](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Bioinformatics-Basics)
 * [Lecture Notes](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Lecture-Notes)
 
