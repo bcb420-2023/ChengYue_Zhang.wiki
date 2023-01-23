@@ -8,7 +8,23 @@ __TOC__
 * Do not the same material from previous courses.
 * When assignment contains coding, the exact code you submit must generate the exact output that is claimed for it.
 
-=== Chapter 6 Data Backup ==
+=== Chapter 6 Data Backup ===
+* Already prepared a hard drive to back up my labtop.
+
+=== Chapter 7 Netiquette ===
+* Etiquette for the Internet and for this course:
+** Be kind
+** Pay attention who you reply to
+** Use informative subject lines
+** Don’t hijack threads
+** Follow the discussion
+** Describe problems clearly
+** Avoid screenshots
+** Show that you’ve done your homework
+** Use mixed case and write full words
+** Don’t Troll
+** No need to directly address someone
+** Resolve when done
 
 
 
