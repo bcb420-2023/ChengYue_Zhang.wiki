@@ -1,0 +1,8 @@
+__TOC__
+
+= Set up GEOmetadb =
+* Install required packages if not yet done so.
+* Tried <code> if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile() </code> as indicated in the slides, but showed error saying <code>Error in download.file(url_geo, destfile = localfile, mode = "wb") : cannot open URL 'http://starbuck1.s3.amazonaws.com/sradb/GEOmetadb.sqlite.gz'</code>. I have no idea where this "starbuck...amazon" website comes from. Then I checked source code by executing <code> getSQLiteFile </code>, and I am so shocked that this URL actually exists in the source code???
+* Went to their [[GitHub page|https://github.com/zhujack/GEOmetadb/blob/master/R/getSQLiteFile.R]]. The URL in the function is normal. 
+* Re-installed GEOmetadb through <code> BiocManager::install("GEOmetadb") </code>, and the problem still remains. So what caused this weird URL to show up?
+* Manually downloaded the database (since the code does not work for some weird reason.) Modified the getSEQLiteFile to the normal version and rerun the code.
