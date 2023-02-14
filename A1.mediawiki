@@ -6,3 +6,10 @@ __TOC__
 * Went to their [[GitHub page|https://github.com/zhujack/GEOmetadb/blob/master/R/getSQLiteFile.R]]. The URL in the function is normal. 
 * Re-installed GEOmetadb through <code> BiocManager::install("GEOmetadb") </code>, and the problem still remains. So what caused this weird URL to show up?
 * Manually downloaded the database (since the code does not work for some weird reason.) Modified the getSEQLiteFile to the normal version and rerun the code.
+
+= RStudio Crush Down when Merging Datasets =
+* In the lecture slides, there is a step of merging datasets to included the mapped HUGO symbols to the Ensembl ids. However, when I tried to map my genes that are not represented as HUGO symbols to their corresponding HUGO symbols, RStudio crushes down and asked for restart. After testing several rounds, the problem still remains.
+* Alternative solution: Since most of the genes are mapped to HUGO symbols already, I first tried to map the ones that are not HUGO symbols as many as possible, and then change the row names of these corresponding genes to their mapped symbols, so that I do not need to used the merging step in my assignment, but still mapp most of my genes to HUGO symbols.
+
+= A Question about Density Plot =
+* My density plot before and after normalization looks exactly the same. Or I should say, the difference is too minimal to be viewed. This has been addressed in the assignment notebook as well.
