@@ -18,7 +18,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 * [Lecture Notes](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Lecture-Notes)
 
 ## Assignments
-* A1
+* [A1](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/A1)
 * A2
 * A3
 
