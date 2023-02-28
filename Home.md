@@ -18,7 +18,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 * [Lecture Notes](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Lecture-Notes)
 
 ## Homework Assignments (Journal Entry)
-* [Annotation sources](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Homework-assignment-(Journal-entry)---Annotation-sources)
+* [Annotation sources](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Annotation-Source:-Human-Phenotype-Ontology-(HPO))
 
 ## Assignments
 * [A1](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/A1)
