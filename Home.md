@@ -16,6 +16,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 * [R Basics (Book)](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/R-Basics)
 * [Bioinfo Basics (Book)](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Bioinformatics-Basics)
 * [Lecture Notes](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Lecture-Notes)
+* [Homework assignment (Journal entry) - Annotation sources](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Homework-assignment-(Journal-entry)---Annotation-sources)
 
 ## Assignments
 * [A1](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/A1)
