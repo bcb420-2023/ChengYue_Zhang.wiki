@@ -1,0 +1,53 @@
+__TOC__
+= Parameters =
+* Data sources : Reactome, Go biologoical process, and Wiki pathways
+* Multiple hypothesis testing (Significance Threshold): Benjamini hochberg
+
+= Questions =
+== 1. What is the top term returned in each data source? ==
+* GO:BP -- Immune System Process
+* REAC -- Immune System
+* WP -- TYROBP causal network in microglia
+
+== 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term) ==
+Look for T column:
+* GO:BP -- 2683
+* Reactome -- 2041
+* WP -- 6
+
+== 3. How many genes from our query are found in the above genesets? ==
+Look for T⋂Q column:
+* GO:BP -- 287
+* Reactome -- 217
+* WP -- 27
+
+== 4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results? ==
+GO:BP and Reactome results are both changed, but Wiki pathway result is not changed.
+* GO:BP -- Antigen processing and presentation
+* Reactome -- Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell
+* WP -- TYROBP causal network in microglia
+
+== 5. Which of the 4 ovarian cancer expression subtypes do you think this list represents? ==
+Four ovarian cancer expression:
+
+1. Immunoreactive: This subtype is characterized by an immune response to the tumor, with high levels of immune cell infiltration and expression of genes involved in immune system function. Patients with this subtype tend to have better outcomes than those with other subtypes.
+
+2. Mesenchymal: This subtype is characterized by high levels of genes involved in extracellular matrix production and remodeling, as well as genes involved in cellular movement and migration. Patients with this subtype tend to have poor outcomes.
+
+3. Differentiated: This subtype is characterized by low levels of gene expression overall, and particularly low levels of genes associated with proliferation. Patients with this subtype tend to have good outcomes.
+
+4. Proliferative: This subtype is characterized by high levels of genes associated with cell proliferation, DNA repair, and angiogenesis. Patients with this subtype tend to have poor outcomes.
+
+According to the result list, which top terms returned are immune system related, the immunoreactive subtype would be most likely represented.
+
+== Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler? ==
+Look for "TFEC" Column of the Detailed Results table.
+
+Yes, it is found annotated only in GO:BP
+* response to stimulus
+* response to stress
+* cellular response to stimulus
+* positive regulation of biological process.
+
+
+
