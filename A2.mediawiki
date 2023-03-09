@@ -1,9 +1,9 @@
 __TOC__
 
 = Time Estimation =
-Time estimated: 3 days
-Time used:
-Started: March.8, 2023
+Time estimated: 3 days <br>
+Time used: <br>
+Started: March.8, 2023 <br>
 Finished: 
 
 = Introduction =
@@ -21,7 +21,7 @@ After fitting the model, we initially identified around 5000 differentially expr
 To ensure that we were focusing on highly differentially expressed genes, we added an additional filter requiring a minimum log fold change of 2. This helped to narrow down the results to only genes that were highly upregulated or downregulated, providing more meaningful and relevant results for our analysis.
 
 
-= Thresholded over-representation analysis =
-== Enrichment Analysis
+= Thresholded Over-representation analysis =
+== Enrichment Analysis ==
 
 = Interpretation =
