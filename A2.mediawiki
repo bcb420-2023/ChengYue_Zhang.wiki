@@ -7,16 +7,21 @@ Started: March.8, 2023
 Finished: 
 
 = Introduction =
-In Assignment 1, we took the RNASeq data from the publication "Chromatin Accessibility Associates with Protein-RNA Correlation in Human Cancer." by Sanghi et al. (@sanghi2021a), cleaned the data, performed normalization, mapped genes to HUGO symbols, and some additional preliminary analysis on the dataset. The authors aimed to investigate how alterations in chromatin structure relate to molecular phenotypes in cancer using multi-omics profiling of human tumors. They applied this approach to a total of 87 human thyroid cancer primary tumors, metastases, and patient-matched normal tissue samples, and identified a local chromatin structure that is highly correlated with coordinated RNA and protein expression, particularly within gene-body enhancers.
+For Assignment 1, we utilized RNASeq data from Sanghi et al.'s publication "Chromatin Accessibility Associates with Protein-RNA Correlation in Human Cancer". The authors aimed to explore the relationship between chromatin structure and molecular phenotypes in cancer by analyzing multi-omics profiles of 87 human thyroid cancer primary tumors, metastases, and patient-matched normal tissue samples. Specifically, they identified a local chromatin structure that showed strong correlation with coordinated RNA and protein expression, particularly within gene-body enhancers.
 
-We obtained the dataset with the ID GSE162515 from GEO, which is linked to the study "Chromatin Accessibility Associates with Protein-RNA Correlation in Human Cancer". The dataset contains a total of 28883 genes, and the experiment conditions are categorized into 27 normal tissue samples, 30 thyroid cancer primary tumor tissue samples, and 30 metastases tissue samples.
+We retrieved the dataset (ID GSE162515) from GEO, which contains 28883 genes and 87 samples categorized into 27 normal tissue, 30 thyroid cancer primary tumor tissue, and 30 metastases tissue samples. To filter out low counts, we removed genes that had less than 1 count per million (cpm) in less than three samples, resulting in the exclusion of 11538 genes. To normalize the data, we utilized TMM with the edgeR package to account for the large deviation of means between the untreated and treated groups while still maintaining the original sample distribution. Surprisingly, the data was already well-aligned after filtering low counts, so normalization only slightly improved the dataset's quality.
 
-To remove low counts, genes that show less than 1 count per million (cpm) in less than three samples are filtered out, resulting in the removal of 11538 genes. Normalization is then performed using TMM with the edgeR package to correct the large deviation of means between the untreated and treated groups while still preserving some of the original sample distribution. Interestingly, the data is already well-aligned after removing low counts, so the normalization step only slightly improves the dataset's quality.
-
-Identifier mapping is accomplished using the package biomaRt with Ensembl data. Ensembl gene IDs in the original dataset are mapped to the corresponding HUGO gene symbols. After removing low counts, genes with duplicate identifiers, and genes that cannot be mapped to HUGO symbols, the final dataset contains 17368 unique genes.
+We also used the biomaRt package with Ensembl data to map Ensembl gene IDs to HUGO gene symbols, resulting in a final dataset of 17368 unique genes after removing low counts, genes with duplicate identifiers, and genes that could not be mapped to HUGO symbols.
 
 = Differential Gene Expression =
+We conducted differential gene expression analysis using edgeR, a specialized tool for analyzing RNASeq data. To correct for multiple comparisons, we utilized the Benjamini-Hochberg method, which is less stringent than the Bonferroni method. This allowed us to obtain a larger number of potentially significant results for downstream analysis.
+
+After fitting the model, we initially identified around 5000 differentially expressed genes. Applying the Benjamini-Hochberg correction reduced this number to around 3000. However, since we were investigating human disease, we further lowered the threshold p-value to 0.01, which still resulted in around 5000 differentially expressed genes.
+
+To ensure that we were focusing on highly differentially expressed genes, we added an additional filter requiring a minimum log fold change of 2. This helped to narrow down the results to only genes that were highly upregulated or downregulated, providing more meaningful and relevant results for our analysis.
+
 
 = Thresholded over-representation analysis =
+== Enrichment Analysis
 
 = Interpretation =
