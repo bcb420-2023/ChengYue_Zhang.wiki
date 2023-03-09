@@ -20,6 +20,8 @@ After fitting the model, we initially identified around 5000 differentially expr
 
 To ensure that we were focusing on highly differentially expressed genes, we added an additional filter requiring a minimum log fold change of 2. This helped to narrow down the results to only genes that were highly upregulated or downregulated, providing more meaningful and relevant results for our analysis.
 
+Since our dataset has three categories of samples (i.e. tumor, metastases and normal), we performed differential expression analysis separately for Tumor vs. Normal, and Metastases vs. Normal. In each analysis, a volcano plot and heatmap is plotted to visualize the results.
+
 
 = Thresholded Over-representation analysis =
 == Enrichment Analysis ==
