@@ -25,7 +25,7 @@ Since our dataset has three categories of samples (i.e. tumor, metastases and no
 
 = Thresholded Over-representation analysis =
 == Enrichment Analysis ==
-we use the g:Profiler R package, and choose GO:BP, REAC, and WP as annotation sources since these are the ones used in the Journal entry homework, which I am more familiar with. I applied P-value threshold of 0.01, and performed enrichment analysis separately on upregulated genes and downregulated genes for "tumor vs. normal" and "metastases vs. normal". 
+we use the gProfiler2 R package, and choose GO:BP, REAC, and WP as annotation sources since these are the ones used in the Journal entry homework, which I am more familiar with. I applied P-value threshold of 0.01, and performed enrichment analysis separately on upregulated genes and downregulated genes for "tumor vs. normal" and "metastases vs. normal". 
 
 = Interpretation =
 The results show evidence that the genes are involved in regulation of gene expression, which can be related to MAPK activation that drives human cancer, which supports the authors' observation from their study that there are extensive MAPK activation in tumor and metastases tissues comparing to normal tissues. There are also evidence from other publications showing that regulation of gene expression has connection with MAPK activation, which further supports our results.
