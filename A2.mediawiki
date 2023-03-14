@@ -2,9 +2,9 @@ __TOC__
 
 = Time Estimation =
 Time estimated: 3 days <br>
-Time used: 2 days <br>
+Time used: 5 days <br>
 Started: March.8, 2023 <br>
-Finished: March.10, 2023
+Finished: March.13, 2023
 
 = Introduction =
 For Assignment 1, we utilized RNASeq data from Sanghi et al.'s publication "Chromatin Accessibility Associates with Protein-RNA Correlation in Human Cancer". The authors aimed to explore the relationship between chromatin structure and molecular phenotypes in cancer by analyzing multi-omics profiles of 87 human thyroid cancer primary tumors, metastases, and patient-matched normal tissue samples. Specifically, they identified a local chromatin structure that showed strong correlation with coordinated RNA and protein expression, particularly within gene-body enhancers.
