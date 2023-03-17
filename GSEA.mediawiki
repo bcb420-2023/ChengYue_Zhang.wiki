@@ -9,8 +9,9 @@ Finished Date: March., 2023<br>
 * Downloaded ranked gene list from [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]
 * Downloaded geneset from [http://download.baderlab.org/EM_Genesets/ baderlab], March.1, 2021 collection, human gene, GOBP all pathways, no IEA. I used "RCurl::getURL" from R to download the data, as taught in lecture.
 
-= Download GSEA =
-GSEA is downloaded from [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html]
+= Setup GSEA =
+* GSEA is downloaded from [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html]
+* Open the GSEAPreranked page from '''Tools''' section.
 
 = Parameters =
 * Maximum geneset size: 200
@@ -20,13 +21,25 @@ GSEA is downloaded from [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame
 
 = Questions =
 == 1. Explain the reasons for using each of the above parameters. ==
-Maximum geneset size of 200 is used because we want to exclude the broad, generic, and non-descriptive terms. Minimum geneset size of 15 is chosen because we do not want to exclude the specific terms that are small or ones that are not necessarily well annotated. Gene set permutation is set to 1000 because the default values allowed for reliable p-value and does not increase much in running time.
+GSEA will automatically normalize the enrichment scores for variation in gene set size. However, the normalization is not very accurate for extremely small or extremely large gene sets. Thus, we want GSEA to ignore gene sets that contain fewer than 15 genes or more than 200 genes. Maximum geneset size of 200 is used because we want to exclude the broad, generic, and non-descriptive terms. Minimum geneset size of 15 is chosen because we do not want to exclude the specific terms that are small or ones that are not necessarily well annotated. Gene set permutation is set to 1000 because the default values allowed for reliable p-value and does not increase much in running time.
+
+(This question is referenced to [http://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html GSEA User Guide])
 
 == 2. What is the top gene set returned for the Mesenchymal sub type? ==
+* '''Top gene set:''' HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+* '''Enrichment Score (ES): ''' 0.8635254
+* '''Normalized Enrichment Score (NES): '''2.5463388
+* '''FDR q-value: '''0.0
+* '''Number of genes in leading edge:''' 145
+* '''Top gene: ''' [https://useast.ensembl.org/Search/Results?q=FBN1 FBN1]
 
 == 3. What is the top gene set returned for the Immunoreactive subtype? ==
+* '''Top gene set:''' HALLMARK_INTERFERON_ALPHA_RESPONSE
+* '''Enrichment Score (ES): ''' -0.85694104
+* '''Normalized Enrichment Score (NES): '''-2.9451892
+* '''FDR q-value: '''0.0
+* '''Number of genes in leading edge:''' 79
+* '''Top gene: ''' [https://useast.ensembl.org/Search/Results?q=PROCR PROCR]
 
-== 4. For each of the genesets answer the below questions: ==
-=== 1. What is its pvalue, ES, NES and FDR associated with it. ===
-=== 2. How many genes in its leading edge? ===
-=== 3. What is the top gene associated with this geneset.===
+= References =
+* Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: a knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences of the United States of America, 102(43), 15545–15550. [https://doi.org/10.1073/pnas.0506580102]
