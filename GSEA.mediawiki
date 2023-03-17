@@ -7,7 +7,7 @@ Finished Date: March.17, 2023<br>
 
 = Download Data =
 * Downloaded ranked gene list from [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk]
-* Downloaded geneset from [http://download.baderlab.org/EM_Genesets/ baderlab], March.1, 2021 collection, human gene, GOBP all pathways, no IEA. I used "RCurl::getURL" from R to download the data, as taught in lecture.
+* Downloaded geneset from [http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/ baderlab], March.1, 2021 collection, human gene, GOBP all pathways, no IEA. I used "RCurl::getURL" from R to download the data, as taught in lecture.
 
 = Setup GSEA =
 * GSEA is downloaded from [https://www.gsea-msigdb.org/gsea/doc/GSEAUserGuideFrame.html]
