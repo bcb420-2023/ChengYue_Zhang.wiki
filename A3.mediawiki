@@ -5,6 +5,7 @@ __TOC__
 * Created Wiki page
 * Write Introduction section
 * Create R Notebook
+* Watch lec recordings
 
 = Time Estimation =
 Time estimated: 5 days <br>
