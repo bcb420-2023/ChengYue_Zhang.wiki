@@ -25,7 +25,7 @@ Email: shengyue.zhang@mail.utoronto.ca
 ## Assignments
 * [A1](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/A1)
 * [A2](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/A2)
-* A3
+* [A3](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/A3)
 
 ## Papers
 * [Paper Notes Template](https://github.com/bcb420-2023/ChengYue_Zhang/wiki/Paper-Notes-Template)
