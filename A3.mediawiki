@@ -4,6 +4,7 @@ __TOC__
 * Read A3 instructions
 * Created Wiki page
 * Write Introduction section
+* Create R Notebook
 
 = Time Estimation =
 Time estimated: 5 days <br>
