@@ -38,4 +38,29 @@ The parameter being used are as following:
 The enrichment analysis results are downloaded as tsv files. However, it needs further process on the column names to be visualized more easily. To do this, I wrote a function called '''processGSEA''', which splits the NAME column of the tsv into several parts, extract the pathway names and the database source from the column, make them into separate columns, and also filtered out the distracting columns that are not very informative for us to interpret. I wrote this function because the same process was performed four times: in both the up- and down- regulated genes for the two comparison groups.
 
 = Visualize Enrichment Analysis in Cytoscape =
+The required apps to install are the following:
+* Enrichmentmap: Used for generating network from GSEA results
+* AutoAnnotate: Used to annotate the network
+* Legend Creator: Used to add color legend for the network
+
+We first use GSEA results to generate the network, and annotate it using AutoAnnotate, and finally collapse all terms to a theme network. We manually layout the networks and add the legend to make it publication standard.
+
+= Parameters to generate network =
+* FDR q-value cutoff: 0.01
+* p-value cutoff: 0.05
+* Edge cutoff: 0.375
+* Edge filtering metric: Jaccard + Overlap combined
+* Parse baderlab names in GMT file: Checked
+
+The FDR q-value and p-value cutoffs were set to be consistent with the cutoff used from Assignment 2. The "Edge cutoff" and "Edge filtering metric" options are default values in Cytoscape, with Jaccard metric measuring the intersection over union and the overlap metric measuring intersection over the minimum size.. The "Parse bader lab names in GMT file" option can provide better readability.
+
+= Parameters to annotate network =
+To annnotate the network, we used AutoAnnotate app using the following default settings:
+* Prevent cluster overlap
+* cluster algorithm: MCL Cluster
+* label column: GS_DESCR
+* label algorithm: WordCloud: Adjacent Words
+* max words per label: 3
+* minimum word occurence: 1
+* adjacent word bonus: 8
 
