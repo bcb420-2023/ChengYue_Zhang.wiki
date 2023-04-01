@@ -29,5 +29,11 @@ Using the non-thresholded dataset from A2 for each comparison group, enrichment 
 
 Non-thresholded enrichment analysis is also performed separately for each comparison group (T vs. N and M vs. N).
 
+The parameter being used are as following:
+* Maximum geneset size: 200
+* Minimum geneset size: 15
+* Number of permutations: 1000
+* No collapse
+
 = Visualize Enrichment Analysis in Cytoscape =
 
