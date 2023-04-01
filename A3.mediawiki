@@ -35,5 +35,7 @@ The parameter being used are as following:
 * Number of permutations: 1000
 * No collapse
 
+The enrichment analysis results are downloaded as tsv files. However, it needs further process on the column names to be visualized more easily. To do this, I wrote a function called '''processGSEA''', which splits the NAME column of the tsv into several parts, extract the pathway names and the database source from the column, make them into separate columns, and also filtered out the distracting columns that are not very informative for us to interpret. I wrote this function because the same process was performed four times: in both the up- and down- regulated genes for the two comparison groups.
+
 = Visualize Enrichment Analysis in Cytoscape =
 
