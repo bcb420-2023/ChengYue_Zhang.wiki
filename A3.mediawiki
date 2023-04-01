@@ -20,3 +20,14 @@ In Assignment 2, we analyzed the normalized count data generated from Assignment
 
 In this assignment, we will further investigate on our dataset and try to gain more insights into the pathways that significant genes are involved in to better understand the mechanism for human tumor. We will use non-thresholded gene enrichment analysis to obtain a more diverse portfolio of differentially expressed genes and compare the results with those from the previously performed thresholded analysis. We hope that the non-thresholded analysis results will strengthen the plausibility of our previous results and the authors’ hypothesis in the original publication. We will use the results obtained from the non-thresholded analysis to create an enrichment map network and conduct further analysis using the network.
 
+= Load data from A2 =
+
+The subsections from A1 and A2 which generates the normalized data counts and the datasets for each comparison group are included in A3. Packages required for those parts are also included.
+
+= GSEA =
+Using the non-thresholded dataset from A2 for each comparison group, enrichment analysis is performed using GSEA version 4.3.2, and the geneset used is the latest version from Bader's lab. The dataset chosen includes all pathways, and with no terms from IEA. 
+
+Non-thresholded enrichment analysis is also performed separately for each comparison group (T vs. N and M vs. N).
+
+= Visualize Enrichment Analysis in Cytoscape =
+
