@@ -41,7 +41,6 @@ The enrichment analysis results are downloaded as tsv files. However, it needs f
 The required apps to install are the following:
 * Enrichmentmap: Used for generating network from GSEA results
 * AutoAnnotate: Used to annotate the network
-* Legend Creator: Used to add color legend for the network
 
 We first use GSEA results to generate the network, and annotate it using AutoAnnotate, and finally collapse all terms to a theme network. We manually layout the networks and add the legend to make it publication standard.
 
@@ -63,4 +62,13 @@ To annnotate the network, we used AutoAnnotate app using the following default s
 * max words per label: 3
 * minimum word occurence: 1
 * adjacent word bonus: 8
+
+= Post Analysis =
+I picked the p53 related signature datasets to perform the known signature post analysis on our network. The datasets chosen are as following:
+* P53_02.v2023.1.Hs
+* P53_DECAMER_Q2.v2023.1.Hs
+
+The testing method used is Mann-Whitney (Two-sided), which is the default set, and the cutoff is 0.01.
+
+The network generated showed that terms P53 TRANSCRIPTIONAL GENE NETWORK, DIRECT P53 EFFECTORS and HALLMARK ALLOGRAFT REJECTION are linked to the two signature gene sets. After checking their ranked gene lists, we observed that FAS gene is one of the top ranked genes in all three terms, and after searching in publications, it was proven as the apoptosis-mediating gene which occupanced with p53 in the unstressed cells. Thus, we claim that FAS gene may be worth further investigation to gain insights on cancer therapy.
 
